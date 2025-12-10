@@ -1,0 +1,202 @@
+2025-12-10 11:05:38,165 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:05:38,169 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:05:38,170 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:05:38,171 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:05:39,074 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:05:39,084 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:05:39,108 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:05:39,114 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:05:56,191 - SystemOptimizer - INFO - System monitoring started
+2025-12-10 11:06:01,302 - SystemOptimizer - INFO - Attempting to connect to Arduino on COM3
+2025-12-10 11:06:01,302 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:06:03,659 - SystemOptimizer - INFO - Starting communication loop
+2025-12-10 11:06:03,659 - SystemOptimizer - INFO - Successfully connected to Arduino on COM3
+2025-12-10 11:06:15,937 - SystemOptimizer - INFO - Relaunching as administrator...
+2025-12-10 11:06:16,353 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:06:16,360 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:06:16,392 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:06:16,397 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:06:17,227 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:06:17,233 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:06:17,245 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:06:17,245 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:06:40,906 - SystemOptimizer - INFO - System monitoring started
+2025-12-10 11:06:56,672 - SystemOptimizer - INFO - Attempting to connect to Arduino on COM3
+2025-12-10 11:06:56,674 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:06:59,031 - SystemOptimizer - INFO - Starting communication loop
+2025-12-10 11:06:59,031 - SystemOptimizer - INFO - Successfully connected to Arduino on COM3
+2025-12-10 11:07:04,207 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:07:14,143 - OneClickOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:07:14,168 - MemoryManager - INFO - Memory cleanup completed: 0.1 MB freed
+2025-12-10 11:07:14,175 - CPUOptimizer - INFO - Process optimization completed: 1 processes optimized
+2025-12-10 11:07:18,221 - OneClickOptimizer - INFO - Starting deep system optimization...
+2025-12-10 11:07:18,944 - MemoryManager - INFO - Memory cleanup completed: 5.5 MB freed
+2025-12-10 11:07:18,951 - CPUOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:04,683 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:08:04,708 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:08:04,714 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:04,831 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 4.7%, RAM: 60.0%, actions: 10)
+2025-12-10 11:08:06,705 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:08:06,726 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:08:06,734 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:06,850 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 4.7%, RAM: 60.1%, actions: 9)
+2025-12-10 11:08:08,720 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:08:08,747 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:08:08,755 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:08,877 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 32.8%, RAM: 60.3%, actions: 9)
+2025-12-10 11:08:18,703 - OneClickOptimizer - INFO - Found 9 startup programs
+2025-12-10 11:08:18,855 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:08:18,882 - SystemOptimizer - INFO - Memory cleanup completed: 0.4 MB freed
+2025-12-10 11:08:18,891 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:19,070 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 80.7%, RAM: 59.4%, actions: 9)
+2025-12-10 11:08:51,158 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:08:51,188 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:08:51,196 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:08:51,321 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 62.5%, RAM: 60.0%, actions: 9)
+2025-12-10 11:10:48,045 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:10:48,050 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:10:48,050 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:10:48,052 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:10:48,052 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:10:48,059 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:10:48,060 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:10:48,060 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:10:48,978 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:10:48,984 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:10:48,998 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:10:48,998 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:10:53,221 - SystemOptimizer - INFO - Attempting to connect to Arduino on COM3
+2025-12-10 11:10:53,221 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:10:55,577 - SystemOptimizer - INFO - Starting communication loop
+2025-12-10 11:10:55,578 - SystemOptimizer - INFO - Successfully connected to Arduino on COM3
+2025-12-10 11:10:56,644 - SystemOptimizer - INFO - System monitoring started
+2025-12-10 11:11:01,395 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:13:37,418 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:13:37,539 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:14:49,851 - SystemOptimizer - INFO - System monitoring stopped
+2025-12-10 11:14:50,442 - SystemOptimizer - INFO - Stopped automatic log monitoring
+2025-12-10 11:14:50,442 - SystemOptimizer - INFO - Log management stopped
+2025-12-10 11:14:50,442 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:14:50,636 - SystemOptimizer - INFO - Communication loop ended
+2025-12-10 11:14:50,696 - SystemOptimizer - INFO - Application closing
+2025-12-10 11:18:08,788 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:18:08,788 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:18:08,789 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:18:08,789 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:18:08,789 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:18:08,789 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:18:08,790 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:18:08,876 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:18:08,928 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:18:08,932 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:18:08,941 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:18:08,941 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:18:16,882 - SystemOptimizer - INFO - Stopped automatic log monitoring
+2025-12-10 11:18:16,882 - SystemOptimizer - INFO - Log management stopped
+2025-12-10 11:18:16,882 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:18:16,882 - SystemOptimizer - INFO - Application closing
+2025-12-10 11:25:22,342 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:25:22,342 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:25:22,343 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:25:22,343 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:25:22,343 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:25:22,343 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:25:22,344 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:25:22,432 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:25:22,507 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:25:22,512 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:25:22,523 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:25:22,523 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:25:25,834 - SystemOptimizer - INFO - Relaunching as administrator...
+2025-12-10 11:25:26,189 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:25:26,189 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:25:26,190 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:25:26,190 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:25:26,190 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:25:26,191 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:25:26,191 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:25:26,315 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:25:26,370 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:25:26,375 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:25:26,385 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:25:26,385 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:25:27,344 - SystemOptimizer - INFO - System monitoring started
+2025-12-10 11:25:28,712 - SystemOptimizer - INFO - Attempting to connect to Arduino on COM3
+2025-12-10 11:25:28,712 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:25:31,073 - SystemOptimizer - INFO - Starting communication loop
+2025-12-10 11:25:31,074 - SystemOptimizer - INFO - Successfully connected to Arduino on COM3
+2025-12-10 11:25:41,287 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:25:59,301 - SystemOptimizer - INFO - System monitoring stopped
+2025-12-10 11:25:59,371 - SystemOptimizer - INFO - Stopped automatic log monitoring
+2025-12-10 11:25:59,371 - SystemOptimizer - INFO - Log management stopped
+2025-12-10 11:25:59,371 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:25:59,401 - SystemOptimizer - INFO - Communication loop ended
+2025-12-10 11:25:59,472 - SystemOptimizer - INFO - Application closing
+2025-12-10 11:26:44,862 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:26:44,862 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:26:44,863 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:26:44,863 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:26:44,864 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:26:44,864 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:26:44,864 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:26:44,956 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:26:45,006 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:26:45,011 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:26:45,022 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:26:45,023 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:26:47,910 - SystemOptimizer - INFO - Relaunching as administrator...
+2025-12-10 11:26:48,287 - SystemOptimizer - INFO - Started automatic log monitoring
+2025-12-10 11:26:48,287 - SystemOptimizer - INFO -    Log directory: logs
+2025-12-10 11:26:48,289 - SystemOptimizer - INFO -    Max file size: 5.0 MB
+2025-12-10 11:26:48,291 - SystemOptimizer - INFO -    Max total size: 50.0 MB
+2025-12-10 11:26:48,291 - SystemOptimizer - INFO - Starting automatic log cleanup...
+2025-12-10 11:26:48,293 - SystemOptimizer - INFO -    Check interval: 60 minutes
+2025-12-10 11:26:48,293 - SystemOptimizer - INFO - Automatic log management enabled
+2025-12-10 11:26:48,294 - SystemOptimizer - INFO - Log cleanup completed - no action needed
+2025-12-10 11:26:48,481 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:26:48,486 - SystemOptimizer - INFO - Found 1 potential Arduino ports
+2025-12-10 11:26:48,498 - SystemOptimizer - INFO - GUI initialized successfully
+2025-12-10 11:26:48,499 - SystemOptimizer - INFO - Starting System Optimizer application
+2025-12-10 11:26:53,688 - SystemOptimizer - INFO - Attempting to connect to Arduino on COM3
+2025-12-10 11:26:53,690 - SystemOptimizer - INFO - Disconnecting from Arduino
+2025-12-10 11:26:56,046 - SystemOptimizer - INFO - Starting communication loop
+2025-12-10 11:26:56,046 - SystemOptimizer - INFO - Successfully connected to Arduino on COM3
+2025-12-10 11:27:02,472 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:27:08,919 - SystemOptimizer - INFO - System monitoring started
+2025-12-10 11:27:56,283 - OneClickOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:27:56,303 - MemoryManager - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:27:56,309 - CPUOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:28:01,882 - OneClickOptimizer - INFO - Starting deep system optimization...
+2025-12-10 11:28:02,601 - MemoryManager - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:28:02,606 - CPUOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:28:15,929 - SystemOptimizer - INFO - Alert thresholds updated
+2025-12-10 11:28:46,836 - OneClickOptimizer - INFO - Found 9 startup programs
+2025-12-10 11:28:47,144 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:28:47,199 - SystemOptimizer - INFO - Memory cleanup completed: 0.2 MB freed
+2025-12-10 11:28:47,209 - SystemOptimizer - INFO - Process optimization completed: 4 processes optimized
+2025-12-10 11:28:49,002 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 62.2%, RAM: 40.7%, actions: 10)
+2025-12-10 11:28:49,406 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:28:49,450 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:28:49,476 - SystemOptimizer - INFO - Process optimization completed: 4 processes optimized
+2025-12-10 11:28:53,579 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 100.0%, RAM: 42.7%, actions: 10)
+2025-12-10 11:28:55,450 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:28:55,471 - SystemOptimizer - INFO - Memory cleanup completed: 1.8 MB freed
+2025-12-10 11:28:55,484 - SystemOptimizer - INFO - Process optimization completed: 2 processes optimized
+2025-12-10 11:28:56,265 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 100.0%, RAM: 47.1%, actions: 10)
+2025-12-10 11:28:57,486 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:28:57,525 - SystemOptimizer - INFO - Memory cleanup completed: 1.7 MB freed
+2025-12-10 11:28:57,543 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:28:57,788 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 100.0%, RAM: 48.0%, actions: 9)
+2025-12-10 11:28:59,507 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:28:59,534 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:28:59,542 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:28:59,666 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 100.0%, RAM: 49.2%, actions: 9)
+2025-12-10 11:29:03,546 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:29:03,572 - SystemOptimizer - INFO - Memory cleanup completed: 0.0 MB freed
+2025-12-10 11:29:03,587 - SystemOptimizer - INFO - Process optimization completed: 0 processes optimized
+2025-12-10 11:29:03,767 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 73.0%, RAM: 49.8%, actions: 10)
+2025-12-10 11:29:07,598 - SystemOptimizer - INFO - Starting quick system optimization...
+2025-12-10 11:29:07,628 - SystemOptimizer - INFO - Memory cleanup completed: 7.5 MB freed
+2025-12-10 11:29:07,640 - SystemOptimizer - INFO - Process optimization completed: 1 processes optimized
+2025-12-10 11:29:07,888 - SystemOptimizer - INFO - Auto-optimization completed (CPU: 91.9%, RAM: 52.1%, actions: 10)
+2025-12-10 11:29:09,116 - PerformanceDashboard - INFO - Process optimization completed: 0 processes optimized

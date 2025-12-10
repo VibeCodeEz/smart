@@ -1,0 +1,50 @@
+{
+  "application": {
+    "name": "System Optimizer with Arduino Integration",
+    "version": "1.0.0",
+    "author": "RovoDev Compatible",
+    "description": "Enhanced system monitoring with Arduino hardware integration"
+  },
+  "monitoring": {
+    "update_interval_ms": 1000,
+    "cpu_sample_interval": 1,
+    "enable_auto_optimization": true,
+    "enable_process_monitoring": true,
+    "enable_hardware_integration": true
+  },
+  "thresholds": {
+    "cpu_warning_percent": 75,
+    "cpu_critical_percent": 90,
+    "ram_warning_percent": 80,
+    "ram_critical_percent": 95,
+    "process_count_warning": 200,
+    "disk_usage_warning_percent": 85
+  },
+  "gui": {
+    "theme": "default",
+    "window_width": 800,
+    "window_height": 900,
+    "enable_system_tray": true,
+    "minimize_to_tray": true,
+    "show_notifications": true
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "system_optimizer.log",
+    "max_log_size_mb": 10,
+    "backup_count": 5,
+    "enable_console_output": true
+  },
+  "optimization": {
+    "enable_memory_cleanup": true,
+    "enable_process_priority_adjustment": false,
+    "enable_temp_file_cleanup": true,
+    "aggressive_mode": false
+  },
+  "alerts": {
+    "enable_sound_alerts": true,
+    "enable_popup_alerts": true,
+    "enable_hardware_alerts": true,
+    "alert_cooldown_seconds": 30
+  }
+}

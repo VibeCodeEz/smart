@@ -1,0 +1,83 @@
+{
+  "hardware_settings": {
+    "arduino": {
+      "auto_detect": true,
+      "preferred_port": "AUTO",
+      "baud_rate": 9600,
+      "timeout": 1.0,
+      "reconnect_delay": 2.0,
+      "max_retries": 3,
+      "heartbeat_interval": 1.0
+    },
+    "oled_display": {
+      "width": 128,
+      "height": 64,
+      "address": "0x3C",
+      "refresh_rate_ms": 200,
+      "contrast": 255,
+      "invert": false
+    },
+    "buzzer": {
+      "enabled": true,
+      "pin": 9,
+      "patterns": {
+        "warning": {
+          "duration_ms": 1000,
+          "beep_count": 3,
+          "beep_duration": 100,
+          "beep_interval": 200
+        },
+        "critical": {
+          "duration_ms": 2000,
+          "beep_count": 10,
+          "beep_duration": 50,
+          "beep_interval": 100
+        },
+        "process_kill": {
+          "duration_ms": 500,
+          "beep_count": 1,
+          "beep_duration": 250,
+          "beep_interval": 0
+        },
+        "system_alert": {
+          "duration_ms": 1500,
+          "beep_count": 5,
+          "beep_duration": 150,
+          "beep_interval": 300
+        }
+      }
+    }
+  },
+  "detection_patterns": {
+    "arduino_identifiers": [
+      "Arduino",
+      "USB-SERIAL CH340",
+      "USB Serial Device",
+      "Silicon Labs CP210x",
+      "FTDI",
+      "CH340",
+      "Micro"
+    ],
+    "vid_pid_pairs": [
+      "2341:0043",
+      "1A86:7523", 
+      "10C4:EA60",
+      "2341:0001"
+    ]
+  },
+  "communication": {
+    "data_format": "json",
+    "packet_delimiter": "\n",
+    "encoding": "utf-8",
+    "send_interval_ms": 1000,
+    "connection_timeout_ms": 5000,
+    "retry_attempts": 3
+  },
+  "safety": {
+    "enable_watchdog": true,
+    "max_packet_size": 512,
+    "validate_json": true,
+    "sanitize_input": true,
+    "log_communication": true
+  }
+}

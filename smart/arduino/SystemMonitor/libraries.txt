@@ -1,0 +1,7 @@
+# Arduino Libraries Required for System Monitor
+# Install these libraries using Arduino IDE Library Manager or arduino-cli
+
+Adafruit SSD1306@2.5.7
+Adafruit GFX Library@1.11.9
+ArduinoJson@6.21.5
+Wire@1.0 (built-in)

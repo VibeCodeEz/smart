@@ -1,0 +1,43 @@
+# Python Dependencies for System Optimizer with Arduino Integration
+# Compatible with Python 3.8+
+
+# Core system monitoring
+psutil>=5.9.0
+
+# Serial communication with Arduino
+pyserial>=3.5
+
+# JSON handling (built-in, but specified for clarity)
+# json - built-in
+
+# GUI framework (tkinter is built-in with most Python installations)
+# tkinter - built-in
+
+# For enhanced GUI features (optional)
+Pillow>=9.0.0
+
+# Windows-specific optional utilities
+pywin32>=306       # provides win32clipboard used in memory cleanup
+wmi>=1.5.1         # used for CPU temperature monitoring (Windows)
+
+# Threading and queue (built-in)
+# threading - built-in
+# queue - built-in
+
+# Time and logging (built-in)
+# time - built-in
+# logging - built-in
+
+# Data handling
+# dataclasses - built-in for Python 3.7+
+
+# Type hints
+# typing - built-in for Python 3.5+
+
+# Optional: For advanced plotting/monitoring (uncomment if needed)
+# matplotlib>=3.7.0
+# numpy>=1.24.0
+
+# Development and testing
+# pytest>=7.0.0
+# black>=22.0.0
